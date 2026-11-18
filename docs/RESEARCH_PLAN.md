@@ -1,6 +1,8 @@
 # CODEX START HERE — Execute the Frozen AMR Research Plan
 
-**Audience: Codex (not a human recipient).** Treat this as an executable engineering handoff, not as a message to send. The plan below is frozen: do not brainstorm new papers or change scope.
+> **Research priority update — 2026-11-18:** This repository preserves the legacy AMR F01 / MCU recovery-policy study. It is no longer the owner's primary personal research track. The current OpenArm fault-injection research plan and milestone status are maintained in [Cadenza Robotics](https://github.com/Jeffaaay/cadenza-robotics#research-milestones) (private repository; authorized access required). Reuse the fault catalog and independent-evaluation principles as appropriate; porting or completed experiments are not implied. Whether to finish F01 as a technical report remains undecided. Old execution dates and imperative handoff text below are historical, not current instructions to resume work. This update does not change company engineering or separately decide the status of P2/P3.
+
+**Historical handoff:** The original instructions below are preserved for provenance. The 2026-11-18 research-priority notice above supersedes their automatic execution and scheduling; do not resume this legacy plan without a current task to do so.
 
 **Immediate actions:**
 1. Inspect the current local workspace and verify the GitHub account, permissions, source locations and repository names. Do not guess source paths or current firmware behavior.

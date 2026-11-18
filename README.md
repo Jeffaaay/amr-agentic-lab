@@ -1,5 +1,7 @@
 # amr-faultbench
 
+> **Research priority update — 2026-11-18:** This repository preserves the legacy AMR F01 / MCU recovery-policy study. It is no longer the owner's primary personal research track. The current OpenArm fault-injection research plan and milestone status are maintained in [Cadenza Robotics](https://github.com/Jeffaaay/cadenza-robotics#research-milestones) (private repository; authorized access required). Reuse the fault catalog and independent-evaluation principles as appropriate; porting or completed experiments are not implied. Whether to finish F01 as a technical report remains undecided. Old execution dates and imperative handoff text below are historical, not current instructions to resume work. This update does not change company engineering or separately decide the status of P2/P3.
+
 Paper 1: AMR-FaultBench. Public research workspace; initialized 2026-10-23, baseline published 2026-10-24. No experiment or hardware validation is claimed.
 
 - [Frozen research plan](docs/RESEARCH_PLAN.md)

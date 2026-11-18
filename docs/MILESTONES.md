@@ -1,6 +1,8 @@
 # Implementation milestones
 
-All dates are 2026, America/Los_Angeles. This schedule is fixed.
+> **Research priority update — 2026-11-18:** This repository preserves the legacy AMR F01 / MCU recovery-policy study. It is no longer the owner's primary personal research track. The current OpenArm fault-injection research plan and milestone status are maintained in [Cadenza Robotics](https://github.com/Jeffaaay/cadenza-robotics#research-milestones) (private repository; authorized access required). Reuse the fault catalog and independent-evaluation principles as appropriate; porting or completed experiments are not implied. Whether to finish F01 as a technical report remains undecided. Old execution dates and imperative handoff text below are historical, not current instructions to resume work. This update does not change company engineering or separately decide the status of P2/P3.
+
+Historical schedule: dates below were the October 2026 plan (America/Los_Angeles). They are not current deadlines, and the recorded statuses below have not been upgraded by this documentation update.
 
 | Milestone | Window | Acceptance | Current status |
 | --- | --- | --- | --- |
