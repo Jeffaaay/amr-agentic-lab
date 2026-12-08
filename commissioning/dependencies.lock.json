@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "dependencies": {
+    "shared_amr_harness": {
+      "kind": "in_repository",
+      "path_from_repository_root": ".",
+      "version_rule": "same full repository commit as the experiment",
+      "status": "planning_and_trace_proposal_only_not_a_functional_harness",
+      "previous_external_reference": {
+        "repository": "https://github.com/Jeffaaay/amr-faultbench.git",
+        "commit": "d53f635fef1c5c6f021a041062089e1bcd5df7b9"
+      }
+    }
+  }
+}

@@ -1,48 +1,52 @@
-# amr-faultbench
+# AMR Agentic Lab
 
-> **Research priority update — 2026-11-18:** This repository preserves the legacy AMR F01 / MCU recovery-policy study. It is no longer the owner's primary personal research track. The current OpenArm fault-injection research plan and milestone status are maintained in [Cadenza Robotics](https://github.com/Jeffaaay/cadenza-robotics#research-milestones) (private repository; authorized access required). Reuse the fault catalog and independent-evaluation principles as appropriate; porting or completed experiments are not implied. Whether to finish F01 as a technical report remains undecided. Old execution dates and imperative handoff text below are historical, not current instructions to resume work. This update does not change company engineering or separately decide the status of P2/P3.
+Fault recovery and physics-grounded commissioning for autonomous mobile robots.
 
-Paper 1: AMR-FaultBench. Public research workspace; initialized 2026-10-23, baseline published 2026-10-24. No experiment or hardware validation is claimed.
+This personal research workspace brings **AMR-FaultBench** and **Agentic
+Commissioning** together around one firmware baseline, trace contract and set of
+offline checks. Agents may propose recovery policies or commissioning parameters;
+independent evaluators assess them against fixed constraints.
 
-- [Frozen research plan](docs/RESEARCH_PLAN.md)
-- [Implementation milestones](docs/MILESTONES.md)
-- [Decisions and IP boundaries](docs/DECISIONS.md)
-- [Audit status](docs/AUDIT_STATUS.md)
-- [Experiment log](docs/EXPERIMENT_LOG.md)
+## Research tracks
 
-## Baseline source code
+| Track | Question | Start here |
+| --- | --- | --- |
+| Fault recovery | Can a proposed policy recover from a defined fault without violating the control contract? | [F01 readiness](experiments/F01_READINESS.md), [fault catalog](faults/CATALOG_PROPOSAL.md), [evaluation protocol](evaluators/METRICS_PROTOCOL.md) |
+| Agentic commissioning | Can proposed parameters satisfy measured physical constraints across payload variants? | [Commissioning](commissioning/README.md), [physics contract](commissioning/docs/PHYSICS_ORACLE_CONTRACT.md), [measurement preparation](commissioning/braking_tests/FIELD_HANDOFF.md) |
 
-Start with [code/](code/README.md): current AMR PCB application source, offline C regressions, source hashes and update instructions. Includes the PD15 telemetry implementation. This is a source/test baseline; paper experiments and hardware acceptance remain pending.
+## Current state
 
-## Structure
+The repository contains an application-source baseline, C host regressions,
+trace schema/review tooling and synthetic contract tests. Commissioning contains
+protocols and parameter templates; unknown measurements remain unknown.
+An end-to-end agent campaign, a completed physics oracle and research hardware
+results are not yet available. Consolidating the repositories does not change
+those experiment statuses or restart historical deadlines.
 
-- `core/`
-- `adapters/ros2/`
-- `adapters/canopen/`
-- `faults/`
-- `evaluators/`
-- `experiments/`
-- `policies/`
-- `baselines/`
-- `tests/`
-- `schemas/`
-- `examples/`
+The owner's primary humanoid research is maintained separately in
+[Cadenza Humanoid](https://github.com/Jeffaaay/cadenza-humanoid).
 
-## Execution boundary
+## Offline checks
 
-Only allowlisted experimental policies may be edited by candidate-generating agents. Evaluators, hidden scenarios, baseline fixtures and safety constraints must be isolated. No live robot credentials, motion or flashing permissions. No safety-limit weakening.
+Run from this repository root with Python 3.10+:
 
-The shared harness lives only in Jeffaaay/amr-faultbench. Exact dependency pins will be recorded before use. Oct 23–24 audit; Oct 25 schema freeze; Oct 26–Nov 1 isolated implementation and separately authorized measurements.
+```sh
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests
+python code/verify_baseline.py
+```
 
-- [Research execution report](docs/RESEARCH_REPORT.md)
-- [Prioritized GitHub backlog](docs/ISSUES.md)
+For the retained C host regressions, compiler requirements and source provenance,
+see [the shared code baseline](code/README.md).
 
-- [中文执行顺序与当前边界](docs/EXECUTION_ROADMAP.md)
-- [功能基准登记](docs/BASELINE_REGISTER.md)
+## Layout
 
-- [首个故障实验的验收说明](experiments/F01_READINESS.md)
-- [六类故障与编号草案](faults/CATALOG_PROPOSAL.md)
-- [恢复技能边界](policies/RECOVERY_CONTRACT.md)
-- [四组方法的评估协议](evaluators/METRICS_PROTOCOL.md)
+- `code/`: one shared firmware snapshot, source manifest and host-test runners.
+- `tools/`, `tests/`, `trace_schema_v1.json`: offline trace checks and fixtures.
+- `faults/`, `policies/`, `evaluators/`, `experiments/`: recovery research contracts.
+- `commissioning/`: payload templates, braking protocols and commissioning research.
+- `docs/`: research records and [consolidation provenance](docs/CONSOLIDATION.md).
 
-- [Trace 草案 2 与离线检查命令](docs/TRACE_DRAFT2_REVIEW.md)
+Existing experiment records retain their original assumptions and evidence.
+Candidate agents do not own evaluators, hidden scenarios or safety constraints.
+No live robot access or actuation is part of the offline checks.

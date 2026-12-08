@@ -1,0 +1,251 @@
+{
+  "source_repository": "Jeffaaay/amr-agentic-commissioning",
+  "source_commit": "719c33e085965fb7e2cd6bd8cc30f9e76a9e8974",
+  "target_base_commit": "df37d8ac65b0c0588f1709f20422cb428e8a0f21",
+  "imported": [
+    {
+      "source_path": ".gitattributes",
+      "destination": "commissioning/.gitattributes",
+      "source_sha256": "5d86ca5bacbf6af21b1be9b99413321a490491328b9c915e0812cc4bfcd6264b"
+    },
+    {
+      "source_path": ".gitignore",
+      "destination": "commissioning/.gitignore",
+      "source_sha256": "f780122a60aa2a22bb6517836b159adc1f34309a2ebc6969adbd378b4b9de5f3"
+    },
+    {
+      "source_path": "README.md",
+      "destination": "commissioning/README.md",
+      "source_sha256": "b581a2167d661e18812179144d440cd9d3305a207a8d39016deb6d1d4ec9e0c9"
+    },
+    {
+      "source_path": "braking_tests/FIELD_HANDOFF.md",
+      "destination": "commissioning/braking_tests/FIELD_HANDOFF.md",
+      "source_sha256": "f52d3d1eff62b057bbae12b6fc9d0121c06c607a9b6d2220ca5e4facd42caf65"
+    },
+    {
+      "source_path": "braking_tests/README.md",
+      "destination": "commissioning/braking_tests/README.md",
+      "source_sha256": "168209c160cc0ab051660710951744116ebdda117451e61bea70c273e541aa1e"
+    },
+    {
+      "source_path": "braking_tests/protocol.md",
+      "destination": "commissioning/braking_tests/protocol.md",
+      "source_sha256": "cb12a78b517af41283bb795a0797509aa915c1e2ea12ccf6d992201e0312f3fa"
+    },
+    {
+      "source_path": "braking_tests/summary.csv",
+      "destination": "commissioning/braking_tests/summary.csv",
+      "source_sha256": "e44fed9cbd4e0eaf97b8eb359253f0ec253e1d256437a21e32c79ce2126ce530"
+    },
+    {
+      "source_path": "code/README.md",
+      "destination": "commissioning/code/README.md",
+      "source_sha256": "6413cb6b0399d4f0eb814390ac63e455c91a88bc9ab065bae3680a4e74020ce7"
+    },
+    {
+      "source_path": "dependencies.lock.json",
+      "destination": "commissioning/dependencies.lock.json",
+      "source_sha256": "53eb77e1070614dd7abea9c2c036a313bab38622c451b6d8a1bde6f6a9bceeb8"
+    },
+    {
+      "source_path": "docs/AUDIT_STATUS.md",
+      "destination": "commissioning/docs/AUDIT_STATUS.md",
+      "source_sha256": "6d3f4d16eca4919e84b6c4891958dddef4fc1783b9d41f43e816986d38cdeb6b"
+    },
+    {
+      "source_path": "docs/BASELINE_REGISTER.md",
+      "destination": "commissioning/docs/BASELINE_REGISTER.md",
+      "source_sha256": "92c629072523f37b6736576c4a047898b97aecc3d8898d1cf3a8e7b3101025ab"
+    },
+    {
+      "source_path": "docs/DECISIONS.md",
+      "destination": "commissioning/docs/DECISIONS.md",
+      "source_sha256": "5442743e0876d043f7acbaa7aff339d9510dcc5c7502981918ed77f2cfd171c9"
+    },
+    {
+      "source_path": "docs/EXECUTION_ROADMAP.md",
+      "destination": "commissioning/docs/EXECUTION_ROADMAP.md",
+      "source_sha256": "ad3187e88da3162c8797c98f651ed2b617fb11ffc4bcef01caad081694db1e30"
+    },
+    {
+      "source_path": "docs/EXPERIMENT_LOG.md",
+      "destination": "commissioning/docs/EXPERIMENT_LOG.md",
+      "source_sha256": "f6f1aefc45b6479b260a795283979bbe9dd3fe12dc2aab126ca78eb0710a31d8"
+    },
+    {
+      "source_path": "docs/ISSUES.md",
+      "destination": "commissioning/docs/ISSUES.md",
+      "source_sha256": "f58bee061ea552509442cde28290ab12f3eac2b7b04e476f4cff59284218f54c"
+    },
+    {
+      "source_path": "docs/MILESTONES.md",
+      "destination": "commissioning/docs/MILESTONES.md",
+      "source_sha256": "28f14705cf5e3ec8d4477f0760ad3fc21b1b759083ce89d3fee70b583e238d74"
+    },
+    {
+      "source_path": "docs/PHYSICS_ORACLE_CONTRACT.md",
+      "destination": "commissioning/docs/PHYSICS_ORACLE_CONTRACT.md",
+      "source_sha256": "7363af886ead2d6fd965f2c19be4a16babfcd479caa8c55c1668de0210a7a98b"
+    },
+    {
+      "source_path": "docs/RESEARCH_PLAN.md",
+      "destination": "commissioning/docs/RESEARCH_PLAN.md",
+      "source_sha256": "fd16cf7bd2f49cb5fe85fbf3f431b2b5138507abcec0cdc10ca3aa5c0e9e7898"
+    },
+    {
+      "source_path": "docs/RESEARCH_REPORT.md",
+      "destination": "commissioning/docs/RESEARCH_REPORT.md",
+      "source_sha256": "fba514e6bc1d3acf8ce9a1f6ae1dc1ec8891f89ee9c0f98634a0cfefcf1417d6"
+    },
+    {
+      "source_path": "experiments/README.md",
+      "destination": "commissioning/experiments/README.md",
+      "source_sha256": "b0fe47667ecc3535e80a715ee1d73e5acd54782f7e721b9552db8d70ca40726a"
+    },
+    {
+      "source_path": "experiments/manifest.template.json",
+      "destination": "commissioning/experiments/manifest.template.json",
+      "source_sha256": "ff80e2198c72caa8c1b2061ebdaf240cab7769158ac07d3d5e48e0ab59436ab4"
+    },
+    {
+      "source_path": "physics_oracle/README.md",
+      "destination": "commissioning/physics_oracle/README.md",
+      "source_sha256": "eb54b801c3ef4a79f3a5d07779256c36a5eb4a27640325b70169ddecd7aebec5"
+    },
+    {
+      "source_path": "platforms/README.md",
+      "destination": "commissioning/platforms/README.md",
+      "source_sha256": "d16e8eba2a9d064a5118ace542a1c8f2c5392600f761a9dd62ebe10064f8266f"
+    },
+    {
+      "source_path": "platforms/current_amr.yaml",
+      "destination": "commissioning/platforms/current_amr.yaml",
+      "source_sha256": "626aecdbec3ca9ed468b8057bc61878509931ded440d66b03cbbd6defeeadcbc"
+    },
+    {
+      "source_path": "platforms/payload_1000kg.yaml",
+      "destination": "commissioning/platforms/payload_1000kg.yaml",
+      "source_sha256": "a7a3134e04783a84444820603be607e9c01a66a88e18fd90ae24efc87ce08a83"
+    },
+    {
+      "source_path": "platforms/payload_600kg.yaml",
+      "destination": "commissioning/platforms/payload_600kg.yaml",
+      "source_sha256": "0d1bdded328c7d58c824bc5277d46417cd504d7ee7e99cfdaee9827dbdb8cd1a"
+    },
+    {
+      "source_path": "specifications/README.md",
+      "destination": "commissioning/specifications/README.md",
+      "source_sha256": "4316e2084864e89116938e35d5e0f2a81b791915ac7f61480b9b96ba54bc36d7"
+    },
+    {
+      "source_path": "sweeps/README.md",
+      "destination": "commissioning/sweeps/README.md",
+      "source_sha256": "ac568ec515ca96cbf895d457c96d9f4332905be2b03053b2740622f9dd6773c7"
+    },
+    {
+      "source_path": "tests/README.md",
+      "destination": "commissioning/tests/README.md",
+      "source_sha256": "0a7225694ffcc5f49b668e8d7f91d69dadad4d8f2cf2248b2c97bde8c25491b9"
+    }
+  ],
+  "deduplicated_into_root_code": [
+    "code/.gitignore",
+    "code/NOTICE.md",
+    "code/VALIDATION.json",
+    "code/baseline/amr_pcb/Core/Inc/app_config.h",
+    "code/baseline/amr_pcb/Core/Inc/battery.h",
+    "code/baseline/amr_pcb/Core/Inc/can_trace.h",
+    "code/baseline/amr_pcb/Core/Inc/canopen.h",
+    "code/baseline/amr_pcb/Core/Inc/command_result.h",
+    "code/baseline/amr_pcb/Core/Inc/diagnostics.h",
+    "code/baseline/amr_pcb/Core/Inc/drive.h",
+    "code/baseline/amr_pcb/Core/Inc/estop_status.h",
+    "code/baseline/amr_pcb/Core/Inc/firmware_identity.h",
+    "code/baseline/amr_pcb/Core/Inc/imu.h",
+    "code/baseline/amr_pcb/Core/Inc/imu_ism330dhcx.h",
+    "code/baseline/amr_pcb/Core/Inc/jetson_protocol.h",
+    "code/baseline/amr_pcb/Core/Inc/jetson_tx.h",
+    "code/baseline/amr_pcb/Core/Inc/lift.h",
+    "code/baseline/amr_pcb/Core/Inc/main.h",
+    "code/baseline/amr_pcb/Core/Inc/modbus_rtu.h",
+    "code/baseline/amr_pcb/Core/Inc/motion_control.h",
+    "code/baseline/amr_pcb/Core/Inc/odom.h",
+    "code/baseline/amr_pcb/Core/Inc/safety_io.h",
+    "code/baseline/amr_pcb/Core/Inc/status_light.h",
+    "code/baseline/amr_pcb/Core/Inc/stm32h7xx_hal_conf.h",
+    "code/baseline/amr_pcb/Core/Inc/stm32h7xx_it.h",
+    "code/baseline/amr_pcb/Core/Inc/wheel_pdo_config.h",
+    "code/baseline/amr_pcb/Core/Inc/wheel_pdo_profile.h",
+    "code/baseline/amr_pcb/Core/Inc/wheel_rpdo_tx.h",
+    "code/baseline/amr_pcb/Core/Src/battery.c",
+    "code/baseline/amr_pcb/Core/Src/can_trace.c",
+    "code/baseline/amr_pcb/Core/Src/canopen.c",
+    "code/baseline/amr_pcb/Core/Src/diagnostics.c",
+    "code/baseline/amr_pcb/Core/Src/drive.c",
+    "code/baseline/amr_pcb/Core/Src/drive_control.c",
+    "code/baseline/amr_pcb/Core/Src/drive_core.c",
+    "code/baseline/amr_pcb/Core/Src/drive_diag.c",
+    "code/baseline/amr_pcb/Core/Src/drive_fault_reset.c",
+    "code/baseline/amr_pcb/Core/Src/drive_internal.h",
+    "code/baseline/amr_pcb/Core/Src/drive_lift_stop_diag.c",
+    "code/baseline/amr_pcb/Core/Src/drive_lift_stop_diag.h",
+    "code/baseline/amr_pcb/Core/Src/drive_safety.c",
+    "code/baseline/amr_pcb/Core/Src/drive_target.c",
+    "code/baseline/amr_pcb/Core/Src/drive_target.h",
+    "code/baseline/amr_pcb/Core/Src/estop_status.c",
+    "code/baseline/amr_pcb/Core/Src/firmware_identity.c",
+    "code/baseline/amr_pcb/Core/Src/imu.c",
+    "code/baseline/amr_pcb/Core/Src/imu_ism330dhcx.c",
+    "code/baseline/amr_pcb/Core/Src/jetson_protocol.c",
+    "code/baseline/amr_pcb/Core/Src/jetson_tx.c",
+    "code/baseline/amr_pcb/Core/Src/lift.c",
+    "code/baseline/amr_pcb/Core/Src/main.c",
+    "code/baseline/amr_pcb/Core/Src/modbus_rtu.c",
+    "code/baseline/amr_pcb/Core/Src/motion_control.c",
+    "code/baseline/amr_pcb/Core/Src/odom.c",
+    "code/baseline/amr_pcb/Core/Src/safety_io.c",
+    "code/baseline/amr_pcb/Core/Src/status_light.c",
+    "code/baseline/amr_pcb/Core/Src/stm32h7xx_hal_msp.c",
+    "code/baseline/amr_pcb/Core/Src/stm32h7xx_it.c",
+    "code/baseline/amr_pcb/Core/Src/syscalls.c",
+    "code/baseline/amr_pcb/Core/Src/sysmem.c",
+    "code/baseline/amr_pcb/Core/Src/system_stm32h7xx.c",
+    "code/baseline/amr_pcb/Core/Src/wheel_pdo_config.c",
+    "code/baseline/amr_pcb/Core/Src/wheel_rpdo_tx.c",
+    "code/baseline/amr_pcb/Core/Startup/startup_stm32h723zgtx.s",
+    "code/baseline/amr_pcb/Drivers/CMSIS/Device/ST/STM32H7xx/LICENSE.txt",
+    "code/baseline/amr_pcb/Drivers/CMSIS/LICENSE.txt",
+    "code/baseline/amr_pcb/Drivers/STM32H7xx_HAL_Driver/LICENSE.txt",
+    "code/baseline/amr_pcb/docs/BOOT_RECOVERY_V1.md",
+    "code/baseline/amr_pcb/docs/PD15_ESTOP_TELEMETRY.md",
+    "code/baseline/amr_pcb/docs/protocol_contract.md",
+    "code/baseline/amr_pcb/jetson_tools/amr_protocol.py",
+    "code/baseline/amr_pcb/jetson_tools/amr_rpdo_diagnostics.py",
+    "code/baseline/amr_pcb/tests/host/fake_bus.c",
+    "code/baseline/amr_pcb/tests/host/fake_bus.h",
+    "code/baseline/amr_pcb/tests/host/stm32h7xx_hal.h",
+    "code/baseline/amr_pcb/tests/host/test_drive_boot_recovery.c",
+    "code/baseline/amr_pcb/tests/host/test_drive_retarget.c",
+    "code/baseline/amr_pcb/tests/host/test_drive_rpdo.c",
+    "code/baseline/amr_pcb/tests/host/test_estop_status.c",
+    "code/baseline/amr_pcb/tests/host/test_lift_base_stop.c",
+    "code/baseline/amr_pcb/tests/host/test_pdo_startup_recovery.c",
+    "code/baseline/amr_pcb/tests/host/test_status_light.c",
+    "code/baseline/amr_pcb/tests/host/test_wheel_rpdo.c",
+    "code/baseline/amr_pcb/tools/run_estop_status_tests.py",
+    "code/baseline/amr_pcb/tools/run_wheel_rpdo_tests.py",
+    "code/baseline_manifest.json",
+    "code/refresh_baseline.py",
+    "code/run_checks.py",
+    "code/source_selection.json",
+    "code/validation/host_checks.txt",
+    "code/verify_baseline.py"
+  ],
+  "adapted_imports": [
+    "commissioning/README.md",
+    "commissioning/code/README.md",
+    "commissioning/dependencies.lock.json",
+    "commissioning/experiments/manifest.template.json"
+  ]
+}

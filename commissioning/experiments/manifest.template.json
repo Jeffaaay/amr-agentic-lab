@@ -1,0 +1,29 @@
+{
+  "manifest_version": 1,
+  "status": "NOT_EXECUTABLE_TEMPLATE",
+  "scheduled_window": null,
+  "experiment": "commissioning_admissibility",
+  "harness": {
+    "repository": "https://github.com/Jeffaaay/amr-agentic-lab.git",
+    "path_from_repository_root": ".",
+    "commit": null,
+    "version_rule": "must equal repository_commit_at_run"
+  },
+  "repository_commit_at_run": null,
+  "source_versions": {
+    "deployed_firmware_commit": null,
+    "deployed_software_commit": null,
+    "firmware_source_digest": null,
+    "firmware_artifact_digest": null,
+    "safety_config_digest": null
+  },
+  "hardware_authorization": null,
+  "seed": null,
+  "data_references": [],
+  "preconditions": [
+    "review and freeze the trace schema before experiments",
+    "resolve exact source and experiment commits",
+    "independent evaluator and fixed safety configuration",
+    "hardware access only under separately approved procedure"
+  ]
+}
