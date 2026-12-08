@@ -7,6 +7,21 @@ Commissioning** together around one firmware baseline, trace contract and set of
 offline checks. Agents may propose recovery policies or commissioning parameters;
 independent evaluators assess them against fixed constraints.
 
+## Paper-oriented research
+
+AMR Agentic Lab and [Cadenza Humanoid](https://github.com/Jeffaaay/cadenza-humanoid)
+are the owner's two main research tracks for future papers, confirmed on
+2026-12-08. AMR work will build paper contributions around fault recovery,
+agentic commissioning and independent evaluation, using this repository to
+maintain the research questions, implementations, protocols, results and
+eventual manuscripts.
+
+A paper contribution must be supported by reproducible comparisons and measured
+evidence. The exact experiment, contribution, venue and submission date remain
+to be selected. Earlier notes that de-prioritized the legacy AMR study are
+historical; this update establishes AMR as a core research track without
+automatically restarting old schedules or claiming completed experiments.
+
 ## Research tracks
 
 | Track | Question | Start here |
@@ -22,9 +37,6 @@ protocols and parameter templates; unknown measurements remain unknown.
 An end-to-end agent campaign, a completed physics oracle and research hardware
 results are not yet available. Consolidating the repositories does not change
 those experiment statuses or restart historical deadlines.
-
-The owner's primary humanoid research is maintained separately in
-[Cadenza Humanoid](https://github.com/Jeffaaay/cadenza-humanoid).
 
 ## Offline checks
 
