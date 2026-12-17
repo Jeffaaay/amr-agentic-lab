@@ -9,18 +9,19 @@ independent evaluators assess them against fixed constraints.
 
 ## Paper-oriented research
 
-AMR Agentic Lab and [Cadenza Humanoid](https://github.com/Jeffaaay/cadenza-humanoid)
-are the owner's two main research tracks for future papers, confirmed on
-2026-12-08. AMR work will build paper contributions around fault recovery,
-agentic commissioning and independent evaluation, using this repository to
-maintain the research questions, implementations, protocols, results and
-eventual manuscripts.
+**[Research topics and decisions · 论文选题与实验复盘](docs/RESEARCH_TOPICS.md)**
 
-A paper contribution must be supported by reproducible comparisons and measured
-evidence. The exact experiment, contribution, venue and submission date remain
-to be selected. Earlier notes that de-prioritized the legacy AMR study are
-historical; this update establishes AMR as a core research track without
-automatically restarting old schedules or claiming completed experiments.
+AMR Agentic Lab and [Cadenza Pianist](https://github.com/Jeffaaay/cadenza-pianist)
+are the two research tracks established on 2026-12-08. This repository records
+the paper questions, alternatives, evaluation criteria and decisions. Start with
+[AMR calibration and sensor disagreement](docs/RESEARCH_TOPICS.md#amr) or the
+[selected two-probe calibration study](docs/RESEARCH_TOPICS.md#two-probe).
+Cadenza maintains the bimanual simulator, implementation and trial records.
+
+The AMR track covers fault recovery, commissioning and independent evaluation.
+The AMR candidates still need validation on independent runs. The two-probe
+results come from a piano simulation. No AMR hardware performance, paper
+acceptance or submission date is claimed. Earlier schedules remain historical.
 
 ## Research tracks
 
