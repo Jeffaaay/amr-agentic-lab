@@ -7,16 +7,14 @@ Commissioning** together around one firmware baseline, trace contract and set of
 offline checks. Agents may propose recovery policies or commissioning parameters;
 independent evaluators assess them against fixed constraints.
 
-## Paper-oriented research
+## Research questions
 
 **[Research topics and decisions · 论文选题与实验复盘](docs/RESEARCH_TOPICS.md)**
 
-AMR Agentic Lab and [Cadenza Pianist](https://github.com/Jeffaaay/cadenza-pianist)
-are the two research tracks established on 2026-12-08. This repository records
-the paper questions, alternatives, evaluation criteria and decisions. Start with
+The mobile robot and piano studies ask how to distinguish different causes of the same observed error. Start with
 [AMR calibration and sensor disagreement](docs/RESEARCH_TOPICS.md#amr) or the
 [selected two-probe calibration study](docs/RESEARCH_TOPICS.md#two-probe).
-Cadenza maintains the bimanual simulator, implementation and trial records.
+[Project 89](https://github.com/Jeffaaay/project-89) maintains the bimanual simulator and trial records.
 
 The AMR track covers fault recovery, commissioning and independent evaluation.
 The AMR candidates still need validation on independent runs. The two-probe
@@ -38,6 +36,12 @@ protocols and parameter templates; unknown measurements remain unknown.
 An end-to-end agent campaign, a completed physics oracle and research hardware
 results are not yet available. Consolidating the repositories does not change
 those experiment statuses or restart historical deadlines.
+
+### Next checks
+
+- Reconcile the firmware baseline with deployment records before interpreting vehicle traces. See the [readiness review](experiments/F01_READINESS.md).
+- Evaluate commissioning proposals only when the [required physical inputs](commissioning/docs/PHYSICS_ORACLE_CONTRACT.md) are available. Missing measurements remain unknown.
+- Track shared work in the [lab issue list](https://github.com/Jeffaaay/amr-agentic-lab/issues). Earlier calendar dates are historical.
 
 ## Offline checks
 

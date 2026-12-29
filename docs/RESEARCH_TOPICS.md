@@ -1,6 +1,6 @@
 # 论文选题与实验复盘
 
-[AMR Agentic Lab](../README.md) · [故障恢复](../experiments/F01_READINESS.md) · [调试与标定](../commissioning/README.md) · [Cadenza Pianist](https://github.com/Jeffaaay/cadenza-pianist)
+[AMR Agentic Lab](../README.md) · [故障恢复](../experiments/F01_READINESS.md) · [调试与标定](../commissioning/README.md) · [Project 89](https://github.com/Jeffaaay/project-89)
 
 2026-12-17 更新。两条研究线共用一个问题。**同一种异常可能有不同原因，最少需要再观察什么，才能决定下一步改哪里？** 这里记录选题依据、反例和下一轮判据。各平台的实现、数据和结论分别保留。
 
@@ -24,13 +24,13 @@
 
 **为什么值得试**　左手同样晚 48 ms，统一提前发令后，延迟组最差一拍的六音间隔为 7 ms，琴位偏移组仍达 218 ms。两组首个读数看起来一样，适合的修法却不同。
 
-**目前证据只来自 Cadenza 的同一套仿真。** 预定主比较中，两种按法各一次通过 156/160 组，只按一次 B 通过 134/160 组。同样试两次，重复 B 通过 135/160 组。换按法仍有两组把单 B 能通过的情况改坏。重复 B 使用同一确定性动作和两份测时噪声，尚未验证实物的机械重复性。
+**目前证据只来自 Project 89 的同一套仿真。** 预定主比较中，两种按法各一次通过 156/160 组，只按一次 B 通过 134/160 组。同样试两次，重复 B 通过 135/160 组。换按法仍有两组把单 B 能通过的情况改坏。重复 B 使用同一确定性动作和两份测时噪声，尚未验证实物的机械重复性。
 
 **下轮判据**　先检查正常动作本身是否达标，再改变回弹、控制器和乐句。把重新标定、复位、移动与试按都计入总时间，比较首遍通过率和原本能过却被改坏的比例。若直接试弹目标段效果相同且更省时，放弃节约时间的主张。自动判断旧标定何时失效仍待验证。
 
-[方法和对照](https://github.com/Jeffaaay/cadenza-pianist/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/README.md) · [8 个实验教训与反例](https://github.com/Jeffaaay/cadenza-pianist/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/LESSONS.md) · [逐组评分](https://github.com/Jeffaaay/cadenza-pianist/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/scores.csv) · [版本和种子](https://github.com/Jeffaaay/cadenza-pianist/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/record.json) · [复核程序](https://github.com/Jeffaaay/cadenza-pianist/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/audit.py)
+[方法和对照](https://github.com/Jeffaaay/project-89/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/README.md) · [8 个实验教训与反例](https://github.com/Jeffaaay/project-89/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/LESSONS.md) · [逐组评分](https://github.com/Jeffaaay/project-89/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/scores.csv) · [版本和种子](https://github.com/Jeffaaay/project-89/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/record.json) · [复核程序](https://github.com/Jeffaaay/project-89/blob/58c668785e42e8803f6be86304f516adeb97c0a5/experiments/two-probe-calibration/audit.py)
 
 ## 两个仓库如何分工
 
 - **AMR Agentic Lab** 保留选题决策、AMR 实验协议与评估方法。[仓库合并记录](CONSOLIDATION.md) 说明了故障恢复和调试研究的来源。
-- **Cadenza Pianist** 维护人形机器人、OpenArm 与灵巧手的实现和双手仿真证据。上面的链接固定到本轮研究版本。跨平台的启发可以复用，各自的样本数与实验结果分开统计。
+- **Project 89** 维护人形机器人、OpenArm 与灵巧手的实现和双手仿真证据。上面的链接固定到本轮研究版本。跨平台的启发可以复用，各自的样本数与实验结果分开统计。
